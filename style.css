@@ -35,7 +35,7 @@ main {
 }
 
 main > div#imagem {
-    background: #062540 url(tela_login.jpg) no-repeat;
+    background: #0c4475 url(tela_login.jpg) no-repeat;
     display: block;
     background-size: cover;
     position: left bottom;
